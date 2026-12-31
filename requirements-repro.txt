@@ -1,0 +1,8 @@
+# Versions verified together on Ubuntu 24.04 x86_64 with CPython 3.12.
+pyserial==3.5
+pyqtgraph==0.14.0
+PyQt6==6.12.2
+PyQt6-Qt6==6.12.1
+PyQt6-sip==13.13.2
+numpy==2.6.0
+colorama==0.4.6

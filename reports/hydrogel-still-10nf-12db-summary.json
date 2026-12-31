@@ -1,0 +1,74 @@
+{
+  "rows": 1601,
+  "valid": 1601,
+  "elapsed_s": 32.0,
+  "device_hz": 50.0,
+  "rx_missing_rows": 0,
+  "discontinuities": 0,
+  "consecutive_interval_ms": {
+    "n": 1600,
+    "min": 20,
+    "max": 20,
+    "p2p": 0,
+    "mean": 20.0,
+    "stddev": 0.0
+  },
+  "reasons": {
+    "OK": 1601
+  },
+  "motions": {
+    "STILL": 1369,
+    "BEND": 232
+  },
+  "adc_mv": {
+    "n": 1601,
+    "min": 1456,
+    "max": 1698,
+    "p2p": 242,
+    "mean": 1561.789,
+    "stddev": 50.555
+  },
+  "resistance_raw_ohm": {
+    "n": 1601,
+    "min": 1184382,
+    "max": 1589888,
+    "p2p": 405506,
+    "mean": 1350264.467,
+    "stddev": 86294.941
+  },
+  "resistance_filtered_ohm": {
+    "n": 1601,
+    "min": 1268456,
+    "max": 1561224,
+    "p2p": 292768,
+    "mean": 1350438.339,
+    "stddev": 85802.093
+  },
+  "window_ms_counts": {
+    "1000": 1601
+  },
+  "max_abs_window_delta_ohm": 56962,
+  "max_window_span_ohm": 56962,
+  "max_abs_1s_delta_ohm": 56962,
+  "max_1s_span_ohm": 56962,
+  "events": {
+    "BEND": 2
+  },
+  "first_100_events": [
+    {
+      "timestamp_ms": 6164,
+      "event": "BEND",
+      "host_time_iso": "2026-12-31T16:27:52.803+08:00",
+      "resistance_ohm": 1483725,
+      "delta_ohm": -51223
+    },
+    {
+      "timestamp_ms": 10464,
+      "event": "BEND",
+      "host_time_iso": "2026-12-31T16:27:57.103+08:00",
+      "resistance_ohm": 1343194,
+      "delta_ohm": -51543
+    }
+  ],
+  "mean_error_pct": null
+}

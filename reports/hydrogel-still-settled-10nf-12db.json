@@ -1,0 +1,21 @@
+{
+  "source": "hardware",
+  "label": "水凝胶接通后稳定段静止，103（10 nF），12 dB",
+  "port": "<本机原生USB串口>",
+  "rows": 1601,
+  "requested_s": 32.0,
+  "board_elapsed_s": 32.0,
+  "complete": true,
+  "bad_frames": 0,
+  "device_config": {
+    "request_id": 1,
+    "trigger_ohm": 50000,
+    "reset_ohm": 20000,
+    "window_ms": 1000,
+    "revision": 0,
+    "adc_gpio": 4,
+    "r_ref_ohm": 1500000,
+    "vcc_mv": 3300,
+    "atten_db": 12
+  }
+}

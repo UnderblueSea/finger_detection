@@ -1,0 +1,122 @@
+{
+  "source": "hardware",
+  "capture": "complete",
+  "operator_confirmation": "deviation_or_unsure",
+  "port": "<本机原生USB串口>",
+  "rows": 1841,
+  "bad_frames": 0,
+  "device_config": {
+    "request_id": 1,
+    "trigger_ohm": 50000,
+    "reset_ohm": 20000,
+    "window_ms": 1000,
+    "revision": 0,
+    "adc_gpio": 4,
+    "r_ref_ohm": 1500000,
+    "vcc_mv": 3300,
+    "atten_db": 12
+  },
+  "cue_timing_note": "Host display cues, not independent measurements of finger motion.",
+  "cues": [
+    {
+      "key": "baseline",
+      "title": "伸直，保持静止",
+      "instruction": "准备开始，接线保持不动。",
+      "seconds": 5,
+      "expected": "NONE",
+      "host_time_iso": "2026-12-31T16:35:19.581+08:00",
+      "last_received_device_ms": 9724
+    },
+    {
+      "key": "bend_1",
+      "title": "第 1 组 · 弯曲",
+      "instruction": "约半秒弯下，然后保持弯曲。",
+      "seconds": 3.5,
+      "expected": "BEND",
+      "host_time_iso": "2026-12-31T16:35:24.598+08:00",
+      "last_received_device_ms": 14744
+    },
+    {
+      "key": "extend_1",
+      "title": "第 1 组 · 伸展",
+      "instruction": "约半秒伸直，然后保持静止。",
+      "seconds": 3.5,
+      "expected": "EXTEND",
+      "host_time_iso": "2026-12-31T16:35:28.098+08:00",
+      "last_received_device_ms": 18244
+    },
+    {
+      "key": "bend_2",
+      "title": "第 2 组 · 弯曲",
+      "instruction": "约半秒弯下，然后保持弯曲。",
+      "seconds": 3.5,
+      "expected": "BEND",
+      "host_time_iso": "2026-12-31T16:35:31.598+08:00",
+      "last_received_device_ms": 21744
+    },
+    {
+      "key": "extend_2",
+      "title": "第 2 组 · 伸展",
+      "instruction": "约半秒伸直，然后保持静止。",
+      "seconds": 3.5,
+      "expected": "EXTEND",
+      "host_time_iso": "2026-12-31T16:35:35.098+08:00",
+      "last_received_device_ms": 25244
+    },
+    {
+      "key": "bend_3",
+      "title": "第 3 组 · 弯曲",
+      "instruction": "约半秒弯下，然后保持弯曲。",
+      "seconds": 3.5,
+      "expected": "BEND",
+      "host_time_iso": "2026-12-31T16:35:38.598+08:00",
+      "last_received_device_ms": 28744
+    },
+    {
+      "key": "extend_3",
+      "title": "第 3 组 · 伸展",
+      "instruction": "约半秒伸直，然后保持静止。",
+      "seconds": 3.5,
+      "expected": "EXTEND",
+      "host_time_iso": "2026-12-31T16:35:42.098+08:00",
+      "last_received_device_ms": 32244
+    },
+    {
+      "key": "before_fast",
+      "title": "伸直，保持静止",
+      "instruction": "下一步是一次快速反向。",
+      "seconds": 4,
+      "expected": "NONE",
+      "host_time_iso": "2026-12-31T16:35:45.598+08:00",
+      "last_received_device_ms": 35744
+    },
+    {
+      "key": "fast_bend",
+      "title": "快速弯曲",
+      "instruction": "现在弯下。",
+      "seconds": 0.55,
+      "expected": "BEND",
+      "host_time_iso": "2026-12-31T16:35:49.598+08:00",
+      "last_received_device_ms": 39744
+    },
+    {
+      "key": "fast_extend",
+      "title": "立即伸展",
+      "instruction": "马上伸直，只做一次。",
+      "seconds": 1.25,
+      "expected": "EXTEND",
+      "host_time_iso": "2026-12-31T16:35:50.138+08:00",
+      "last_received_device_ms": 40284
+    },
+    {
+      "key": "after_fast",
+      "title": "伸直，保持静止",
+      "instruction": "动作已做完，等数据记录结束。",
+      "seconds": 5,
+      "expected": "NONE",
+      "host_time_iso": "2026-12-31T16:35:51.398+08:00",
+      "last_received_device_ms": 41544
+    }
+  ],
+  "end_host_time_iso": "2026-12-31T16:35:56.398+08:00"
+}

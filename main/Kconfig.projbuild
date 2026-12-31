@@ -1,0 +1,30 @@
+menu "Hydrogel single-channel monitor"
+
+config HYDROGEL_REF_OHM
+    int "Measured upper divider resistance (ohms)"
+    range 1000 10000000
+    default 1500000
+
+config HYDROGEL_VCC_MV
+    int "Measured 3V3 divider supply (mV)"
+    range 2500 3600
+    default 3300
+
+config HYDROGEL_GPIO
+    int "ADC1 GPIO"
+    range 1 10
+    default 4
+    help
+        Check the board and external wiring before changing the pin.
+        GPIO3 is an ESP32-S3 strapping pin.
+
+choice HYDROGEL_ADC_ATTEN
+    prompt "ADC attenuation"
+    default HYDROGEL_ATTEN_6
+    config HYDROGEL_ATTEN_6
+        bool "6 dB (0-1600 mV effective range)"
+    config HYDROGEL_ATTEN_12
+        bool "12 dB (0-2900 mV effective range)"
+endchoice
+
+endmenu

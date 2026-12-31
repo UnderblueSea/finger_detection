@@ -1,0 +1,68 @@
+{
+  "rows": 1601,
+  "valid": 1601,
+  "elapsed_s": 32.0,
+  "device_hz": 50.0,
+  "rx_missing_rows": 0,
+  "discontinuities": 0,
+  "consecutive_interval_ms": {
+    "n": 1600,
+    "min": 20,
+    "max": 20,
+    "p2p": 0,
+    "mean": 20.0,
+    "stddev": 0.0
+  },
+  "reasons": {
+    "OK": 1601
+  },
+  "motions": {
+    "UNKNOWN": 54,
+    "STILL": 1340,
+    "EXTEND": 207
+  },
+  "adc_mv": {
+    "n": 1601,
+    "min": 1462,
+    "max": 1681,
+    "p2p": 219,
+    "mean": 1577.007,
+    "stddev": 41.369
+  },
+  "resistance_raw_ohm": {
+    "n": 1601,
+    "min": 1193145,
+    "max": 1557443,
+    "p2p": 364298,
+    "mean": 1374590.468,
+    "stddev": 70060.467
+  },
+  "resistance_filtered_ohm": {
+    "n": 1597,
+    "min": 1291878,
+    "max": 1509119,
+    "p2p": 217241,
+    "mean": 1374548.711,
+    "stddev": 69252.573
+  },
+  "window_ms_counts": {
+    "1000": 1601
+  },
+  "max_abs_window_delta_ohm": 56828,
+  "max_window_span_ohm": 56828,
+  "max_abs_1s_delta_ohm": 56828,
+  "max_1s_span_ohm": 56828,
+  "events": {
+    "EXTEND": 1
+  },
+  "first_100_events": [
+    {
+      "timestamp_ms": 1724,
+      "event": "EXTEND",
+      "host_time_iso": "2026-12-31T16:28:58.220+08:00",
+      "resistance_ohm": 1353026,
+      "delta_ohm": 38927
+    }
+  ],
+  "mean_error_pct": null
+}

@@ -1,0 +1,18 @@
+Simulated data only. No device connected by these tests.
+OK ADC bounds, two divider references (calculated), median
+OK startup, still, subthreshold
+OK exact threshold, early bend/extend, held pose
+OK fast reversals, local extrema with zero endpoint delta
+OK continuous motion deduplication and rearm
+OK slow drift, rolling window, invalid gap, parameters
+OK jitter and time-window boundaries
+test_bad_frames_do_not_hide_next_sample (test_host.WireTests.test_bad_frames_do_not_hide_next_sample) ... ok
+test_guided_phase_assignment (test_host.WireTests.test_guided_phase_assignment) ... ok
+test_parameter_validation (test_host.WireTests.test_parameter_validation) ... ok
+test_round_trip_and_report (test_host.WireTests.test_round_trip_and_report) ... ok
+test_split_and_multiple_frames (test_host.WireTests.test_split_and_multiple_frames) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.004s
+
+OK

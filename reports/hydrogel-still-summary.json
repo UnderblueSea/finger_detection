@@ -1,0 +1,393 @@
+{
+  "rows": 1601,
+  "valid": 774,
+  "elapsed_s": 32.0,
+  "device_hz": 50.0,
+  "rx_missing_rows": 0,
+  "discontinuities": 0,
+  "consecutive_interval_ms": {
+    "n": 1600,
+    "min": 20,
+    "max": 20,
+    "p2p": 0,
+    "mean": 20.0,
+    "stddev": 0.0
+  },
+  "reasons": {
+    "OK": 774,
+    "ADC_RANGE": 774,
+    "ADC_HIGH": 53
+  },
+  "motions": {
+    "UNKNOWN": 1402,
+    "BEND": 116,
+    "EXTEND": 83
+  },
+  "adc_mv": {
+    "n": 774,
+    "min": 1170,
+    "max": 1599,
+    "p2p": 429,
+    "mean": 1472.824,
+    "stddev": 91.193
+  },
+  "resistance_raw_ohm": {
+    "n": 774,
+    "min": 823944,
+    "max": 1410053,
+    "p2p": 586109,
+    "mean": 1215657.619,
+    "stddev": 131632.265
+  },
+  "resistance_filtered_ohm": {
+    "n": 254,
+    "min": 930044,
+    "max": 1372896,
+    "p2p": 442852,
+    "mean": 1129985.539,
+    "stddev": 103342.728
+  },
+  "window_ms_counts": {
+    "1000": 1601
+  },
+  "max_abs_window_delta_ohm": 216795,
+  "max_window_span_ohm": 301744,
+  "max_abs_1s_delta_ohm": 216795,
+  "max_1s_span_ohm": 301744,
+  "events": {
+    "BEND": 22,
+    "EXTEND": 25
+  },
+  "first_100_events": [
+    {
+      "timestamp_ms": 244,
+      "event": "BEND",
+      "host_time_iso": "2026-12-31T16:16:11.530+08:00",
+      "resistance_ohm": 1141409,
+      "delta_ohm": -104015
+    },
+    {
+      "timestamp_ms": 344,
+      "event": "EXTEND",
+      "host_time_iso": "2026-12-31T16:16:11.630+08:00",
+      "resistance_ohm": 1257660,
+      "delta_ohm": 12236
+    },
+    {
+      "timestamp_ms": 384,
+      "event": "BEND",
+      "host_time_iso": "2026-12-31T16:16:11.671+08:00",
+      "resistance_ohm": 1083507,
+      "delta_ohm": -161917
+    },
+    {
+      "timestamp_ms": 424,
+      "event": "EXTEND",
+      "host_time_iso": "2026-12-31T16:16:11.710+08:00",
+      "resistance_ohm": 1152733,
+      "delta_ohm": -92691
+    },
+    {
+      "timestamp_ms": 584,
+      "event": "EXTEND",
+      "host_time_iso": "2026-12-31T16:16:11.870+08:00",
+      "resistance_ohm": 1180022,
+      "delta_ohm": 91110
+    },
+    {
+      "timestamp_ms": 644,
+      "event": "BEND",
+      "host_time_iso": "2026-12-31T16:16:11.930+08:00",
+      "resistance_ohm": 1110759,
+      "delta_ohm": 21847
+    },
+    {
+      "timestamp_ms": 1164,
+      "event": "EXTEND",
+      "host_time_iso": "2026-12-31T16:16:12.450+08:00",
+      "resistance_ohm": 1237832,
+      "delta_ohm": 83677
+    },
+    {
+      "timestamp_ms": 1224,
+      "event": "BEND",
+      "host_time_iso": "2026-12-31T16:16:12.510+08:00",
+      "resistance_ohm": 1182927,
+      "delta_ohm": 28772
+    },
+    {
+      "timestamp_ms": 2844,
+      "event": "EXTEND",
+      "host_time_iso": "2026-12-31T16:16:14.129+08:00",
+      "resistance_ohm": 1259197,
+      "delta_ohm": 45381
+    },
+    {
+      "timestamp_ms": 3024,
+      "event": "EXTEND",
+      "host_time_iso": "2026-12-31T16:16:14.309+08:00",
+      "resistance_ohm": 1333429,
+      "delta_ohm": 140284
+    },
+    {
+      "timestamp_ms": 6984,
+      "event": "BEND",
+      "host_time_iso": "2026-12-31T16:16:18.270+08:00",
+      "resistance_ohm": 1132979,
+      "delta_ohm": -126218
+    },
+    {
+      "timestamp_ms": 7044,
+      "event": "EXTEND",
+      "host_time_iso": "2026-12-31T16:16:18.330+08:00",
+      "resistance_ohm": 1372896,
+      "delta_ohm": 113699
+    },
+    {
+      "timestamp_ms": 7104,
+      "event": "BEND",
+      "host_time_iso": "2026-12-31T16:16:18.390+08:00",
+      "resistance_ohm": 1288732,
+      "delta_ohm": 29535
+    },
+    {
+      "timestamp_ms": 27184,
+      "event": "EXTEND",
+      "host_time_iso": "2026-12-31T16:16:38.469+08:00",
+      "resistance_ohm": 1225771,
+      "delta_ohm": 51541
+    },
+    {
+      "timestamp_ms": 28704,
+      "event": "BEND",
+      "host_time_iso": "2026-12-31T16:16:39.989+08:00",
+      "resistance_ohm": 1074103,
+      "delta_ohm": -97241
+    },
+    {
+      "timestamp_ms": 28744,
+      "event": "EXTEND",
+      "host_time_iso": "2026-12-31T16:16:40.030+08:00",
+      "resistance_ohm": 1168464,
+      "delta_ohm": -2880
+    },
+    {
+      "timestamp_ms": 28964,
+      "event": "EXTEND",
+      "host_time_iso": "2026-12-31T16:16:40.250+08:00",
+      "resistance_ohm": 1301358,
+      "delta_ohm": 74085
+    },
+    {
+      "timestamp_ms": 28984,
+      "event": "BEND",
+      "host_time_iso": "2026-12-31T16:16:40.269+08:00",
+      "resistance_ohm": 1124602,
+      "delta_ohm": -102671
+    },
+    {
+      "timestamp_ms": 29004,
+      "event": "EXTEND",
+      "host_time_iso": "2026-12-31T16:16:40.290+08:00",
+      "resistance_ohm": 1230281,
+      "delta_ohm": 3008
+    },
+    {
+      "timestamp_ms": 29024,
+      "event": "BEND",
+      "host_time_iso": "2026-12-31T16:16:40.309+08:00",
+      "resistance_ohm": 1141409,
+      "delta_ohm": -85864
+    },
+    {
+      "timestamp_ms": 29344,
+      "event": "EXTEND",
+      "host_time_iso": "2026-12-31T16:16:40.629+08:00",
+      "resistance_ohm": 1200491,
+      "delta_ohm": 59082
+    },
+    {
+      "timestamp_ms": 29404,
+      "event": "BEND",
+      "host_time_iso": "2026-12-31T16:16:40.690+08:00",
+      "resistance_ohm": 1072765,
+      "delta_ohm": -68644
+    },
+    {
+      "timestamp_ms": 29424,
+      "event": "EXTEND",
+      "host_time_iso": "2026-12-31T16:16:40.709+08:00",
+      "resistance_ohm": 1184382,
+      "delta_ohm": 42973
+    },
+    {
+      "timestamp_ms": 29444,
+      "event": "BEND",
+      "host_time_iso": "2026-12-31T16:16:40.729+08:00",
+      "resistance_ohm": 1072765,
+      "delta_ohm": -68644
+    },
+    {
+      "timestamp_ms": 29864,
+      "event": "EXTEND",
+      "host_time_iso": "2026-12-31T16:16:41.150+08:00",
+      "resistance_ohm": 1080813,
+      "delta_ohm": -60596
+    },
+    {
+      "timestamp_ms": 29944,
+      "event": "BEND",
+      "host_time_iso": "2026-12-31T16:16:41.229+08:00",
+      "resistance_ohm": 1016523,
+      "delta_ohm": -124886
+    },
+    {
+      "timestamp_ms": 29984,
+      "event": "EXTEND",
+      "host_time_iso": "2026-12-31T16:16:41.270+08:00",
+      "resistance_ohm": 1114897,
+      "delta_ohm": -26512
+    },
+    {
+      "timestamp_ms": 30064,
+      "event": "BEND",
+      "host_time_iso": "2026-12-31T16:16:41.349+08:00",
+      "resistance_ohm": 1114897,
+      "delta_ohm": -26512
+    },
+    {
+      "timestamp_ms": 30144,
+      "event": "EXTEND",
+      "host_time_iso": "2026-12-31T16:16:41.429+08:00",
+      "resistance_ohm": 1055498,
+      "delta_ohm": -85911
+    },
+    {
+      "timestamp_ms": 30284,
+      "event": "BEND",
+      "host_time_iso": "2026-12-31T16:16:41.569+08:00",
+      "resistance_ohm": 1017803,
+      "delta_ohm": -123606
+    },
+    {
+      "timestamp_ms": 30344,
+      "event": "EXTEND",
+      "host_time_iso": "2026-12-31T16:16:41.630+08:00",
+      "resistance_ohm": 1071429,
+      "delta_ohm": -129062
+    },
+    {
+      "timestamp_ms": 30444,
+      "event": "BEND",
+      "host_time_iso": "2026-12-31T16:16:41.730+08:00",
+      "resistance_ohm": 1020367,
+      "delta_ohm": -52398
+    },
+    {
+      "timestamp_ms": 30624,
+      "event": "EXTEND",
+      "host_time_iso": "2026-12-31T16:16:41.909+08:00",
+      "resistance_ohm": 1151312,
+      "delta_ohm": 86545
+    },
+    {
+      "timestamp_ms": 30664,
+      "event": "BEND",
+      "host_time_iso": "2026-12-31T16:16:41.949+08:00",
+      "resistance_ohm": 1083507,
+      "delta_ohm": 57997
+    },
+    {
+      "timestamp_ms": 30824,
+      "event": "EXTEND",
+      "host_time_iso": "2026-12-31T16:16:42.110+08:00",
+      "resistance_ohm": 1090267,
+      "delta_ohm": 86473
+    },
+    {
+      "timestamp_ms": 30904,
+      "event": "BEND",
+      "host_time_iso": "2026-12-31T16:16:42.189+08:00",
+      "resistance_ohm": 994960,
+      "delta_ohm": -139420
+    },
+    {
+      "timestamp_ms": 31004,
+      "event": "EXTEND",
+      "host_time_iso": "2026-12-31T16:16:42.289+08:00",
+      "resistance_ohm": 1047607,
+      "delta_ohm": -67290
+    },
+    {
+      "timestamp_ms": 31124,
+      "event": "BEND",
+      "host_time_iso": "2026-12-31T16:16:42.409+08:00",
+      "resistance_ohm": 1000000,
+      "delta_ohm": 1262
+    },
+    {
+      "timestamp_ms": 31204,
+      "event": "EXTEND",
+      "host_time_iso": "2026-12-31T16:16:42.489+08:00",
+      "resistance_ohm": 1070093,
+      "delta_ohm": -58691
+    },
+    {
+      "timestamp_ms": 31244,
+      "event": "BEND",
+      "host_time_iso": "2026-12-31T16:16:42.530+08:00",
+      "resistance_ohm": 1099790,
+      "delta_ohm": -28994
+    },
+    {
+      "timestamp_ms": 31264,
+      "event": "EXTEND",
+      "host_time_iso": "2026-12-31T16:16:42.549+08:00",
+      "resistance_ohm": 1154155,
+      "delta_ohm": 42018
+    },
+    {
+      "timestamp_ms": 31424,
+      "event": "BEND",
+      "host_time_iso": "2026-12-31T16:16:42.709+08:00",
+      "resistance_ohm": 1074103,
+      "delta_ohm": 2674
+    },
+    {
+      "timestamp_ms": 31584,
+      "event": "EXTEND",
+      "host_time_iso": "2026-12-31T16:16:42.869+08:00",
+      "resistance_ohm": 1128784,
+      "delta_ohm": 192760
+    },
+    {
+      "timestamp_ms": 31604,
+      "event": "BEND",
+      "host_time_iso": "2026-12-31T16:16:42.889+08:00",
+      "resistance_ohm": 988688,
+      "delta_ohm": 52664
+    },
+    {
+      "timestamp_ms": 31664,
+      "event": "EXTEND",
+      "host_time_iso": "2026-12-31T16:16:42.949+08:00",
+      "resistance_ohm": 1140000,
+      "delta_ohm": 56493
+    },
+    {
+      "timestamp_ms": 31804,
+      "event": "BEND",
+      "host_time_iso": "2026-12-31T16:16:43.089+08:00",
+      "resistance_ohm": 1083507,
+      "delta_ohm": 46347
+    },
+    {
+      "timestamp_ms": 32024,
+      "event": "EXTEND",
+      "host_time_iso": "2026-12-31T16:16:43.309+08:00",
+      "resistance_ohm": 984940,
+      "delta_ohm": -83820
+    }
+  ],
+  "mean_error_pct": null
+}

@@ -1,0 +1,3 @@
+idf_component_register(SRCS "main.c" "measure.c" "motion.c"
+                       PRIV_REQUIRES esp_adc esp_driver_usb_serial_jtag esp_timer
+                       INCLUDE_DIRS ".")

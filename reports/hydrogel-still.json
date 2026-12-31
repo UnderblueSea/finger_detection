@@ -1,0 +1,13 @@
+{
+  "source": "hardware",
+  "stage": "B",
+  "load": "hydrogel",
+  "instruction": "naturally still",
+  "wiring": "user confirmed as specified",
+  "measured_resistance_ohm": null,
+  "measured_gpio4_mv": null,
+  "parallel_capacitor_nf": null,
+  "duration_ms": 32000,
+  "sample_rows": 1601,
+  "board_config_reply": "#CONFIG,1,50000,20000,1000,0,4,1500000,3300,6"
+}

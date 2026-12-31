@@ -1,0 +1,3 @@
+Native USB live Qt connection, GET and SET acknowledgements, sample config revision,
+record/stop, CSV round-trip and export verified. Window restored to 1000 ms.
+This is a software integration check against the real board, not a sensor experiment.
